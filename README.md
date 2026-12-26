@@ -1,16 +1,20 @@
-## Hi there 👋
+# Carlos Bergson
 
-<!--
-**carlosblouzada/carlosblouzada** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Programador Full-Stack e Analista de Produto em São José, SC.
 
-Here are some ideas to get you started:
+## Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+React, Next.js, TypeScript, Node, Python, PostgreSQL, Supabase e Firebase.
+
+## Projetos em destaque
+
+- **Kentro Backup** (privado)
+- **Concurso Inteligente** (privado)
+- [CVE Simulados](https://github.com/carlosblouzada/cve)
+- [inRun](https://github.com/carlosblouzada/inrun)
+
+## Contato
+
+- LinkedIn: [linkedin.com/in/carlos-bergson](https://linkedin.com/in/carlos-bergson)
+- Site: [louzadatech.com.br](https://louzadatech.com.br)
+- Email: [carloslbergson@gmail.com](mailto:carloslbergson@gmail.com)
